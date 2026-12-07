@@ -1,16 +1,22 @@
 @baseUrl = http://localhost:54596/todos
+
+### GET list of tasks
 GET {{baseUrl}}/
 Accept: application/json
 
+### GET list of non-completed tasks
 GET {{baseUrl}}/?completed=false
 Accept: application/json
 
+### GET list of archived tasks
 GET {{baseUrl}}/?archived=true
 Accept: application/json
 
+### GET list of tasks sorted by ID DESC
 GET {{baseUrl}}/?_sort=id&_order=desc
 Accept: application/json
 
+### POST new task
 POST {{baseUrl}}/
 Content-Type: application/json
 
@@ -21,8 +27,8 @@ Content-Type: application/json
   "archived": false
 }
 
-### PUT – oznacz jako zakończone (podmień ID na to z odpowiedzi POST)
-PUT {{baseUrl}}/3
+### PUT
+PUT {{baseUrl}}/4
 Content-Type: application/json
 
 {
@@ -32,8 +38,8 @@ Content-Type: application/json
   "archived": false
 }
 
-### PUT – zarchiwizuj (to samo ID)
-PUT {{baseUrl}}/3
+### PUT
+PUT {{baseUrl}}/4
 Content-Type: application/json
 
 {
@@ -43,4 +49,5 @@ Content-Type: application/json
   "archived": true
 }
 
-DELETE {{baseUrl}}/3
+### DELETE task
+DELETE {{baseUrl}}/4

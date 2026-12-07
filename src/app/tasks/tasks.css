@@ -1,0 +1,61 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.new-task {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid black;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.title {
+  flex: 1;
+  font-size: 1.1rem;
+}
+
+.deadline {
+  width: 140px;
+}
+
+.deadline span {
+  background: orange;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.actions {
+  width: 60px;
+  text-align: right;
+}
+
+/* zakończone zadania */
+.task.completed {
+  opacity: 0.5;
+}
+
+.task.completed .title,
+.task.completed .deadline span {
+  text-decoration: line-through;
+}
+
+.archive-btn {
+  margin-top: 5px;
+}

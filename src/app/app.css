@@ -1,0 +1,30 @@
+header {
+  background: #323c85;
+  color: #e8e7fa;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav a {
+  color: #e8e7fa;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 1.1rem;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+.router-outlet {
+  flex: 1;
+  padding: 20px;
+}
+
+footer {
+  background: #00803f;
+  color: white;
+  padding: 10px 20px;
+}
