@@ -1,0 +1,46 @@
+@baseUrl = http://localhost:54596/todos
+GET {{baseUrl}}/
+Accept: application/json
+
+GET {{baseUrl}}/?completed=false
+Accept: application/json
+
+GET {{baseUrl}}/?archived=true
+Accept: application/json
+
+GET {{baseUrl}}/?_sort=id&_order=desc
+Accept: application/json
+
+POST {{baseUrl}}/
+Content-Type: application/json
+
+{
+  "title": "Zadanie z REST Client",
+  "deadline": "2030-01-01",
+  "completed": false,
+  "archived": false
+}
+
+### PUT – oznacz jako zakończone (podmień ID na to z odpowiedzi POST)
+PUT {{baseUrl}}/3
+Content-Type: application/json
+
+{
+  "title": "Zadanie z REST Client",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": false
+}
+
+### PUT – zarchiwizuj (to samo ID)
+PUT {{baseUrl}}/3
+Content-Type: application/json
+
+{
+  "title": "Zadanie z REST Client",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": true
+}
+
+DELETE {{baseUrl}}/3
